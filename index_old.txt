@@ -1,6 +1,25 @@
 <head>
-<!--<title>Ioannis Progakis - Βιβλία</title>-->
 
+    <!-- ANALYTICS GOOGLE -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZ31YYBW43"></script>
+<script>
+window.dataLayer = window.dataLayer || []; 
+function gtag()
+{
+dataLayer.push(arguments);
+}
+gtag('js', new Date());
+gtag('config', 'G-EZ31YYBW43');
+</script> 
+   
+<!--<title>Ioannis Progakis - Βιβλία</title>-->
+<title>Ιωάννης Προγάκης | Διηγήματα, Ποιήματα, Τραγούδια και Βιβλία</title>
+<meta name="description" content="Η προσωπική ηλεκτρονική βιβλιοθήκη του Ιωάννη Προγάκη
+με διηγήματα, ποιήματα, παιδικά βιβλία στην ελληνική γλώσσα.">
+<meta name="keywords" content="Ιωάννης Προγάκης, διηγήματα, ποιήματα, βιβλία,
+ελληνική λογοτεχνία, παιδικά βιβλία">
+    
 <style>
 body {
 background-color: #d6f0ff;
@@ -8,7 +27,10 @@ background-color: #d6f0ff;
 </style>
 
 </head>
-<p>Καλώς ήρθατε στην προσωπική βιβλιοθήκη του Ιωάννη Προγάκη.</p>
+<p>Καλώς ήρθατε στην προσωπική βιβλιοθήκη του Ιωάννη Προγάκη.
+Εδώ θα βρείτε διηγήματα, ποιήματα, παιδικά βιβλία,
+ελληνική λογοτεχνία γραμμένα στην ελληνική γλώσσα.
+</p>
 
 <table>
 <tr>
@@ -40,195 +62,564 @@ background-color: #d6f0ff;
 </tr>
 </table>
 
+   <!-- ΔΙΑΔΙΚΑΣΙΑ -->
+<div style="
+border-left:8px solid darkred;
+<!--background-color:white; -->
+padding-left:15px;
+margin-top:15px;
+margin-bottom:20px;
+width:700px;
+font-size:18px;    
+margin-left:520px;
+<!--margin-right:auto;  -->  
+">
+
+📌 Όλα τα βιβλία αποστέλλονται ηλεκτρονικά (PDF).
+<br>    
+🛒 Διαδικασία αγοράς: Πληρωμή → Δήλωση e-mail παραλήπτη → Αποστολή βιβλίου
+<br> 
+📧 Επικοινωνία: iprogakis@gmail.com
+    
+</div>
+
+
+   
 <!--                ΔΙΗΓΗΜΑΤΑ                 -->
 
-<h1 style="color:darkblue;">Διηγήματα</h1>
+<!-- <h1 style="color:darkblue;">Διηγήματα</h1> -->
+<div style="position:relative;">
+    <h1 style="color:darkblue;">Διηγήματα</h1>
+    <a href="Logo_1.png" target="_blank">
+      <img src="Logo_1.png"
+         style="
+         position:absolute;
+         top:160px;
+         right:140px;
+         width:120px;">
+     </a>   
+</div>    
 <br>
-1. <a href="Πέντε χρόνια μοναξιά.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Πέντε χρόνια μοναξιά - Διήγημα</a>
-   <br>
-     <a href="Πέντε χρόνια μοναξιά_Περίληψη.txt"
-     style="text-decoration:none;
-           "
-     >
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-     &nbsp;&nbsp;Περίληψη</a>
-   <br>
-2. <a href="Όταν η δικαιοσύνη αργεί.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Όταν η δικαιοσύνη αργεί - Αστυνομικό διήγημα</a>
-   <br>
-     <a href="Όταν η δικαιοσύνη αργεί_Περίληψη.txt"
-     style="text-decoration:none;
-           "
-     >
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-     &nbsp;&nbsp;Περίληψη</a>
-   <br>
-3. <a href="Πέντε μέρες του Ιούλη.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Πέντε μέρες του Ιούλη - Διήγημα</a>
-   <br>
-     <a href="Πέντε μέρες του Ιούλη_Περίληψη.txt"
-     style="text-decoration:none;
-           "
-     >
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-     &nbsp;&nbsp;Περίληψη</a>
-   <br>
-4. <a href="αρχαιοι_Ελληνες.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Αρχαίοι Έλληνες - Φως που λάμπει στους αιώνες</a>
-   <br>
-     <a href="Αρχαίοι Έλληνες_Περίληψη.txt"
-     style="text-decoration:none;
-           "
-     >
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-     &nbsp;&nbsp;Περίληψη</a>
-   <br>
-5. <a href="Το μεγαλύτερό μου ταξίδι.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Το μεγαλύτερό μου ταξίδι - Εξερευνώντας το σύμπαν</a>
-   <br>
-     <a href="Το μεγαλύτερό μου ταξίδι_Περίληψη.txt"
-     style="text-decoration:none;
-           "
-     >
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-     &nbsp;&nbsp;Περίληψη</a>
-   <br>
-6. <a href="Ζευγαρια.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Ζευγάρια - Μικρές ιστορίες συμπεριφοράς</a>
-   <br>
-     <a href="Ζευγάρια_Περίληψη.txt"
-     style="text-decoration:none;
-           "
-     >
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-     &nbsp;&nbsp;Περίληψη</a>
-   <br>
-7. <a href="Δυο στρατόπεδα.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Δυο στρατόπεδα - Παραμύθι για μεγάλους</a>
-   <br>
-     <a href="Δυο στρατόπεδα_Περίληψη.txt"
-     style="text-decoration:none;
-           "
-     >
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-     &nbsp;&nbsp;Περίληψη</a>
-   <br>
+1.
+   <!-- Α. Βιβλίο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Πέντε χρόνια μοναξιά - Διήγημα
+</a>
 
+   <!-- Β. Payment link    -->
+<a href="https://www.paypal.com/ncp/payment/25P9JXELVX3TQ"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€6)
+</a>
+<br>
 
+   <!-- Γ. Περίληψη -->
+<a href="Πέντε χρόνια μοναξιά_Περίληψη.txt"
+style="text-decoration:none;
+color:green;font-size:14px;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;Περίληψη
+</a>
+<br>   
+   
+2.
+  <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Όταν η δικαιοσύνη αργεί - Αστυνομικό διήγημα
+</a>
 
+  <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/PAGVQ5L8V3YH6"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€5)
+</a>
+
+<br>
+  <!--Περίληψη -->
+<a href="Όταν η δικαιοσύνη αργεί_Περίληψη.txt"
+style="text-decoration:none;
+color:green;font-size:14px;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;Περίληψη
+</a>
+<br>
+   
+3.
+   <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Πέντε μέρες του Ιούλη - Διήγημα 
+</a>
+
+  <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/9D4B6THBWLVEQ"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€5)                
+</a>
+
+<br>
+  <!--Περίληψη -->
+<a href="Πέντε μέρες του Ιούλη_Περίληψη.txt"
+style="text-decoration:none;
+color:green;font-size:14px;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;Περίληψη
+</a>
+   <br>
+4.
+      <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Αρχαίοι Έλληνες - Φως που λάμπει στους αιώνες 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/QU4ESHTWBLDWA"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€6)                
+</a>
+
+<br>
+   <!--Περίληψη -->
+<a href="Αρχαίοι Έλληνες_Περίληψη.txt"
+style="text-decoration:none;
+color:green;font-size:14px;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;Περίληψη
+</a>
+<br>
+   
+5.
+        <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Το μεγαλύτερό μου ταξίδι - Εξερευνώντας το σύμπαν 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/GY8V5VGFV6N46"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€3)                
+</a>
+
+<br>
+   <!--Περίληψη -->
+<a href="Το μεγαλύτερό μου ταξίδι_Περίληψη.txt"
+style="text-decoration:none;
+color:green;font-size:14px;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;Περίληψη
+</a>
+   <br>
+6.
+      <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Ζευγάρια - Μικρές ιστορίες συμπεριφοράς 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/PXQAKCMHQ94FW"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€4)                
+</a>
+
+<br>
+   <!--Περίληψη -->
+<a href="Ζευγάρια_Περίληψη.txt"
+style="text-decoration:none;
+color:green;font-size:14px;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;Περίληψη
+</a> 
+   <br>
+7.
+   <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Δυο στρατόπεδα - Παραμύθι για μεγάλους 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/LDE6XUMJ97ACE"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€4)                
+</a>
+
+<br>
+   <!--Περίληψη -->
+<a href="Δυο στρατόπεδα_Περίληψη.txt"
+style="text-decoration:none;
+color:green;font-size:14px;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;Περίληψη
+</a> 
+<br>
+
+<table>
+<tr>
+<td width="65%">
 
 <!--                ΠΟΙΗΜΑΤΑ                 -->
 
 <hr>
 <h1 style="color:darkblue;">Ποιήματα</h1>
-1. <a href="Εποχή του AI.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Εποχή του AI </a>
+1.
+   <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Εποχή του AI 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/R4MUJDXVYYNT6"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€4)                
+</a>
 <br>
-2. <a href="Σκόρπια ποιήματα.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Σκόρπια ποιήματα - Εκδόσεις Ποιείν</a>
+2.
+      <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Σκόρπια ποιήματα - Εκδόσεις Ποιείν 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/VKTZU7TZDQBSE"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€4)                
+</a>
 <br>
-3. <a href="Μυθολογία_και_άστρα.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Μυθολογία και άστρα - Ποιήματα και σημειώσεις</a>
+3.
+   <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Μυθολογία και άστρα - Ποιήματα και σημειώσεις 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/JRYC348766U8Y"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€4)                
+</a>
 <br>
-4. <a href="Ελλήνων μακραίωνη πορεία.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Ελλήνων μακραίωνη πορεία</a>
+4.
+      <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Ελλήνων μακραίωνη πορεία 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/PNMAJS9S8BQZG"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€4)                
+</a>
 <br>
-5. <a href="Ποιητικα_Ανεκδοτα.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Ποιητικά ανέκδοτα - Ας ευθυμήσουμε</a>
+5.
+       <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Ποιητικά ανέκδοτα - Ας ευθυμήσουμε 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/TXVVF9HJLJRL4"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€3)                
+</a>
 <br>
-6. <a href="Τα ερωτικα μου.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Τα ερωτικά μου</a>
+6. 
+        <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Τα ερωτικά μου 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/H364RKE6EUJYS"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€3)                
+</a>  
 <br>
-7. <a href="Τα πολιτικά μου.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Τα πολιτικά μου</a>
+7.
+    <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Τα πολιτικά μου - Ζωώδεις σκέψεις
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/CTYS4GEN5QHVW"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€3)                
+</a>  
 <br>
-8. <a href="Ποιητικές_Συμβουλές.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Ποιητικές συμβουλές -Διδακτικές ιστορίες</a>
+8.
+   <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Ποιητικές_Συμβουλές - Διδακτικές ιστορίες
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/WH3VKKCFQEXA6"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€3)                
+</a>  
 <br>
-9. <a href="Βιοι_Σπουδαιων_Ευρωπαιων.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Βίοι σπουδαίων Ευρωπαίων</a>
+9.
+    <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Βίοι σπουδαίων Ευρωπαίων 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/SX3Z2ZWY8SFGC"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€3)                
+</a>  
 <br>
-10. <a href="Ποιήματα_σε_καραντινα.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Ποιήματα σε καραντίνα</a>
+10.
+    <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Ποιήματα σε καραντίνα 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/GU3F2AYBFWH4W"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€3)                
+</a>  
 <br>
-11. <a href="Ανθολογία των πρώτων μου ποιημάτων.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Ανθολογία των πρώτων μου ποιημάτων</a>
+11.
+     <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Ανθολογία των πρώτων μου ποιημάτων 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/BACSDN8KB3MHJ"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€3)                
+</a>   
 <br>
 
+      <!--ΤΡΑΓΟΥΔΙΑ -->
+</td>
+<td width="35%"
+style="
+padding-left:0px;
+padding-top:40px;    
+vertical-align:top;">
+
+ <h2 style="color:darkblue;">
+🎵 Μελοποιημένα ποιήματα
+</h2>
+
+<b>Εποχή του AI</b>
+<br>
+   <a href="Τραγούδια του ΑΙ.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Τραγούδια του AI</a>
+
+   <a href="Ταξιδεύοντας μαζί σου.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Ταξιδεύοντας μαζί σου</a>
+
+       <a href="Ατιμώρητοι θήτες.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Ατιμώρητοι θύτες</a>
+<br>
+
+    <b>Σκόρπια ποιήματα</b>
+    <br>
+   <a href="Εγώ περνώ σαν άνεμος.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Εγώ περνώ σαν άνεμος</a>
+
+   <a href="Ο χθεσινός μου εαυτός.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Ο χθεσινός μου εαυτός</a>
+
+       <a href="Στ’ αεροπλάνο.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Στ’ αεροπλάνο</a>
+<br>
+
+       <b> Μυθολογία και άστρα</b>
+    <br>
+   <a href="Δάφνη.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Δάφνη</a>
+
+   <a href="Νάρκισσος.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Νάρκισσος</a>
+<br>
+
+           <b> Ποιητικά ανέκδοτα</b>
+    <br>
+   <a href="Μεταμφιεσεις.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Μεταμφιέσεις</a>
+<br>
+
+        <b>Τα ερωτικά μου</b>
+    <br>
+   <a href="Άσβεστος πόθος.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Άσβεστος πόθος</a>
+
+   <a href="Μικρό μου αστέρι_2.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Μικρό μου αστέρι</a>
+
+       <a href="Παίρνω το ρίσκο.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Παίρνω το ρίσκο</a>
+<br>
+
+        <b>Τα πολιτικά μου</b>
+    <br>
+   <a href="Μοιράστε το φεγγάρι.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Μοιράστε το φεγγάρι</a>
+
+   <a href="Νεοέλληνας.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Νεοέλληνας</a>
+<br>
+
+    <b>  Ανθολογία των πρώτων μου ποιημάτων</b>
+    <br>
+   <a href="Τριανταφυλακι ζηλευτο.mp3"
+   style="text-decoration:none;
+          color:green;font-size:16px;"
+   >
+   ▶ Τριανταφυλλάκι ζηλευτό</a>
+<br>
+    
+</td>
+</tr>
+</table>    
 
 <!--                ΠΑΙΔΙΚΑ                 -->
 
 <hr>
 <h1 style="color:darkblue;">Παιδικά</h1>
-1. <a href="Τρελαίνομαι για ποδόσφαιρο.pdf"
+1.
+   <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Τρελαίνομαι για ποδόσφαιρο 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/ET8LNHKWJ4D8W"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€2)                
+</a>   
+<br>
+2.
+    <!--Βιβλιο -->
+<a
+style="text-decoration:none;
+color:blue;font-size:24px;">
+Ο Τόμι κι ο φίλος του 
+</a>
+
+   <!--Payment link -->
+<a href="https://www.paypal.com/ncp/payment/QSHXPKM62C3WL"
+style="text-decoration:none;
+color:red;font-size:20px;">
+🛒 ΑΓΟΡΑ (€2)                
+</a>   
+<br>
+
+<!--                ΤΑ ΤΡΑΓΟΥΔΙΑ ΜΟΥ                 
+<hr>
+<h1 style="color:darkblue;">Τα τραγούδια μου</h1>
+1.
+   <a href="A better world.mp4"
    style="text-decoration:none;
           color:blue;font-size:24px;"
    >
-   Τρελαίνομαι για ποδόσφαιρο</a>
+   A better world</a>
 <br>
-2. <a href="Ο Τόμι κι ο φίλος του.pdf"
-   style="text-decoration:none;
-          color:blue;font-size:24px;"
-   >
-   Ο Τόμι κι ο φίλος του</a>
-<br>
-
-
+-->    
+    
 <!--                ΡΗΤΑ ΜΟΥ                 -->
 
 <hr>
@@ -238,9 +629,25 @@ background-color: #d6f0ff;
           color:blue;font-size:24px;"
    >
    Ρητά μου</a>
-
 <br>
 
+<P STYLE="TEXT-ALIGN:CENTER; FONT-SIZE:12PX;">
+Copyright © 2026 Ioannis Progakis
+</P>
 
+<!-- Google forms  -->  
+<HR>
+<H2 CLASS="SECTIONTITLE">Σχόλια Αναγνωστών</H2>
+<P>
+Σας άρεσε κάποιo βιβλίο; Έχετε κάποια παρατήρηση; Θα χαρούμε να διαβάσουμε το σχόλιό σας.
+</P>
+
+<P STYLE="FONT-SIZE:24PX;">
+<A HREF="https://docs.google.com/forms/d/e/1FAIpQLSc63zhoLIJNl-SjYR9FSKmmwsl1J0e4N8gVsedaGNfxCPrSQw/viewform?usp=publish-editor"
+   TARGET="_BLANK">
+📝 Γράψτε το σχόλιό σας
+</A>
+</P>
+    
 </body>
 </html>
